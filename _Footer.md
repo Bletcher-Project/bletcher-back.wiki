@@ -1,1 +1,1 @@
-[Go back to Home](#Home)
+[Go back to Home](https://github.com/Bletcher-Project/bletcher-back/wiki)
