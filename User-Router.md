@@ -1,4 +1,4 @@
-### Post User (회원가입) /api/users/
+### POST User (회원가입) /api/users/
 
 #### Body
 
@@ -8,7 +8,7 @@
 
 ---
 
-### Get User (유저 정보 찾기) /api/users
+### GET User (유저 정보 찾기) /api/users
 
 #### Query
 
@@ -18,7 +18,7 @@
 
 ---
 
-### Delete User (회원탈퇴) /api/users/:id
+### DELETE User (회원탈퇴) /api/users/:id
 
 #### Params
 
