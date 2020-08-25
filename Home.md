@@ -1,1 +1,7 @@
 Welcome to the bletcher-back wiki!
+
+## REST api Docs
+
+### [Auth Router](https://github.com/Bletcher-Project/bletcher-back/wiki/Auth-Router)
+
+### [User Router](https://github.com/Bletcher-Project/bletcher-back/wiki/User-Router)
