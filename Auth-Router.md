@@ -1,4 +1,4 @@
-### Post Auth (로그인) /api/auth/
+### POST Auth (로그인) /api/auth/
 
 #### Body
 
@@ -7,7 +7,7 @@
 
 ---
 
-### Get Auth (토큰 인증) /api/auth
+### GET Auth (토큰 인증) /api/auth
 
 #### Headers
 
@@ -15,7 +15,7 @@
 
 ---
 
-### Get Auth Check (토큰 정보 체크) /api/auth/check
+### GET Auth Check (토큰 정보 체크) /api/auth/check
 
 #### Headers
 
