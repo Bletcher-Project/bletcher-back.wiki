@@ -1,5 +1,3 @@
-## Auth Router
-
 ### Post Auth (로그인) /api/auth/
 
 #### Body
