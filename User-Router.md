@@ -6,6 +6,8 @@
 - nickname
 - password
 
+---
+
 ### Get User (유저 정보 찾기) /api/users
 
 #### Query
@@ -13,6 +15,8 @@
 - id
 - email
 - nickname
+
+---
 
 ### Delete User (회원탈퇴) /api/users/:id
 
