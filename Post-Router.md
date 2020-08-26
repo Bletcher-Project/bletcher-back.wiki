@@ -17,10 +17,10 @@
 
 ### GET Posts (모든 게시글 최신순 불러오기) /api/posts/
 
-#### Query (없을 경우 전체 포스트 불러옴)
+#### Query
 
-- page
-- limit 
+- page (default = 1)
+- limit (default = 10)
 
 ---
 
@@ -38,10 +38,10 @@
 
 - user의 id
 
-#### Query (없을 경우 전체 포스트 불러옴)
+#### Query
 
-- page
-- limit 
+- page (default = 1)
+- limit (default = 10)
 
 ---
 
@@ -51,10 +51,10 @@
 
 - category의 id
 
-#### Query (없을 경우 전체 포스트 불러옴)
+#### Query
 
-- page
-- limit 
+- page (default = 1)
+- limit (default = 10) 
 
 ---
 
