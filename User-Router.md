@@ -1,27 +1,42 @@
-### POST User (회원가입) /api/users/
-
-#### Body
-
-- email
-- nickname
-- password
-
----
-
-### GET User (유저 정보 찾기) /api/users
-
-#### Query
-
-- id
-- email
-- nickname
-
----
-
-### DELETE User (회원탈퇴) /api/users/:id
-
-#### Params
-
-- 탈퇴하려는 user의 id
-
----
+<table>
+  <tr>
+    <th>Description</th>
+    <th>Method</th>
+    <th>URI</th>
+    <th>Headers</th>
+    <th>Body</th>
+    <th>Query</th>
+  </tr>
+  <tr>
+    <td>회원가입</td>
+    <td>POST</td>
+    <td>/api/users/</td>
+    <td></td>
+    <td>
+      email <br />
+      nickname <br />
+      password <br />
+    </td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>유저 정보 찾기</td>
+    <td>GET</td>
+    <td>/api/users/</td>
+    <td></td>
+    <td></td>
+    <td>
+      id <br />
+      email <br />
+      nickname <br />
+    </td>
+  </tr>
+  <tr>
+    <td>회원탈퇴</td>
+    <td>DELETE</td>
+    <td>/api/users/:id</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
