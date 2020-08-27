@@ -1,0 +1,5 @@
+|description|method|uri|headers|body|query|
+|:---|:---|:---|:---|:---|:---|
+|로그인|POST|/api/auth/||id, password||
+|토큰 인증|GET|/api/auth|x-access-token|||
+|토큰 정보 체크|GET|/api/auth/check|x-access-token|||
