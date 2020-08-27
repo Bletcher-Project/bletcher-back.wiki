@@ -13,8 +13,8 @@
     <td>/api/auth</td>
     <td></td>
     <td>
-      <li>id</li>
-      <li>password</li>
+      id <br />
+      password <br />
     </td>
     <td></td>
   </tr>
