@@ -9,3 +9,5 @@ Welcome to the bletcher-back wiki!
 ### [Post Router](https://github.com/Bletcher-Project/bletcher-back/wiki/Post-Router)
 
 ### [Favorite Router](https://github.com/Bletcher-Project/bletcher-back/wiki/Favorite-Router)
+
+### [Funding Router](https://github.com/Bletcher-Project/bletcher-back/wiki/Funding-Router)
