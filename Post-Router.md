@@ -95,6 +95,17 @@
       limit <br />
     </td>
   </tr>
+  <tr>
+    <td>현재 로그인한 사용자의 즐겨찾기 게시물 가져오기 (즐겨찾기 추가한 최신순)</td>
+    <td>GET</td>
+    <td>/api/posts/my/favorites</td>
+    <td>x-access-token</td>
+    <td></td>
+    <td>
+      page <br />
+      limit <br />
+    </td>
+  </tr>
 </table>
 
 ### Default Value
