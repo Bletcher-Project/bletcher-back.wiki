@@ -50,8 +50,8 @@
     <td></td>
     <td></td>
     <td>
-      page (default = 1) <br />
-      limit (default = 10) <br />
+      page = 1 <br />
+      limit = 10 <br />
     </td>
   </tr>
   <tr>
@@ -69,8 +69,8 @@
     <td></td>
     <td></td>
     <td>
-      page (default = 1) <br />
-      limit (default = 10) <br />
+      page = 1 <br />
+      limit = 10 <br />
     </td>
   </tr>
   <tr>
@@ -80,8 +80,8 @@
     <td></td>
     <td></td>
     <td>
-      page (default = 1) <br />
-      limit (default = 10) <br />
+      page = 1 <br />
+      limit = 10 <br />
     </td>
   </tr>
   <tr>
@@ -91,8 +91,8 @@
     <td></td>
     <td></td>
     <td>
-      page (default = 1) <br />
-      limit (default = 10) <br />
+      page = 1 <br />
+      limit = 10 <br />
     </td>
   </tr>
 </table>
