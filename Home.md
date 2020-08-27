@@ -7,3 +7,5 @@ Welcome to the bletcher-back wiki!
 ### [User Router](https://github.com/Bletcher-Project/bletcher-back/wiki/User-Router)
 
 ### [Post Router](https://github.com/Bletcher-Project/bletcher-back/wiki/Post-Router)
+
+### [Favorite Router](https://github.com/Bletcher-Project/bletcher-back/wiki/Favorite-Router)
