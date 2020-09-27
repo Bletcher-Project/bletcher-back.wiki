@@ -106,6 +106,28 @@
       limit <br />
     </td>
   </tr>
+  <tr>
+    <td>펀딩중인 게시글 가져오기</td>
+    <td>GET</td>
+    <td>/api/posts/funds/ongoing</td>
+    <td></td>
+    <td></td>
+    <td>
+      page <br />
+      limit <br />
+    </td>
+  </tr>
+  <tr>
+    <td>펀딩 끝난 게시글 가져오기</td>
+    <td>GET</td>
+    <td>/api/posts/funds/end</td>
+    <td></td>
+    <td></td>
+    <td>
+      page <br />
+      limit <br />
+    </td>
+  </tr>
 </table>
 
 ### Default Value
