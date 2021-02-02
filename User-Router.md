@@ -32,6 +32,20 @@
     </td>
   </tr>
   <tr>
+    <td>회원 정보 수정</td>
+    <td>PATCH</td>
+    <td>/api/users/</td>
+    <td>x-access-token</td>
+    <td></td>
+    <td>
+      email <br />
+      nickname <br />
+      checkpassword <br />
+      introduce <br />
+      img(file)
+    </td>
+  </tr>
+  <tr>
     <td>회원탈퇴</td>
     <td>DELETE</td>
     <td>/api/users/:id</td>
