@@ -36,7 +36,6 @@
     <td>PATCH</td>
     <td>/api/users/</td>
     <td>x-access-token</td>
-    <td></td>
     <td>
       email <br />
       nickname <br />
@@ -44,6 +43,7 @@
       introduce <br />
       img(file)
     </td>
+    <td></td>
   </tr>
   <tr>
     <td>회원탈퇴</td>
