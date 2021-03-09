@@ -63,6 +63,17 @@
     <td></td>
   </tr>
   <tr>
+    <td>메인 페이지 게시글 가져오기</td>
+    <td>GET</td>
+    <td>/api/posts/main/:userid</td>
+    <td></td>
+    <td></td>
+    <td>
+      page <br />
+      limit <br />
+    </td>
+  </tr>
+  <tr>
     <td>유저 전체 게시글 불러오기</td>
     <td>GET</td>
     <td>/api/posts/user/:id</td>
@@ -128,17 +139,7 @@
       limit <br />
     </td>
   </tr>
-  <tr>
-    <td>메인 페이지 게시글 가져오기</td>
-    <td>GET</td>
-    <td>/api/posts/main/:userid</td>
-    <td></td>
-    <td></td>
-    <td>
-      page <br />
-      limit <br />
-    </td>
-  </tr>
+  
 </table>
 
 ### Default Value
