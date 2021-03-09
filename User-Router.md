@@ -32,6 +32,16 @@
     </td>
   </tr>
   <tr>
+    <td>유저 비밀번호 조회</td>
+    <td>GET</td>
+    <td>/api/users/check</td>
+    <td></td>
+    <td></td>
+    <td>
+      checkpassword <br />
+    </td>
+  </tr>
+  <tr>
     <td>회원 정보 수정</td>
     <td>PATCH</td>
     <td>/api/users/</td>
@@ -39,7 +49,6 @@
     <td>
       email <br />
       nickname <br />
-      checkpassword <br />
       introduce <br />
       img(file)
     </td>
