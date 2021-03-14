@@ -36,10 +36,8 @@
     <td>GET</td>
     <td>/api/users/check</td>
     <td></td>
+    <td>checkpassword</td>
     <td></td>
-    <td>
-      checkpassword <br />
-    </td>
   </tr>
   <tr>
     <td>회원 정보 수정</td>
