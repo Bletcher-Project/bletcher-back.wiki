@@ -33,7 +33,7 @@
   </tr>
   <tr>
     <td>유저 비밀번호 조회</td>
-    <td>GET</td>
+    <td>POST</td>
     <td>/api/users/check</td>
     <td>x-access-token</td>
     <td>checkpassword</td>
