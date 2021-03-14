@@ -35,7 +35,7 @@
     <td>유저 비밀번호 조회</td>
     <td>GET</td>
     <td>/api/users/check</td>
-    <td></td>
+    <td>x-access-token</td>
     <td>checkpassword</td>
     <td></td>
   </tr>
@@ -46,6 +46,7 @@
     <td>x-access-token</td>
     <td>
       email <br />
+      password <br />
       nickname <br />
       introduce <br />
       img(file)
